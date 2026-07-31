@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano de Ação LinkedIn 90 Dias — Gustavo Mello</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --verde:  #2E9E5B;
+    --verde2: #7FD858;
+    --ink:    #0B1A12;
+    --branco: #FFFFFF;
+    --cinza:  #4A4A4A;
+    --cinza-claro: #DEE3DC;
+    --vermelho: #C0392B;
+    --tint:   #F1F5F1;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #EDEFEC;
+    color: var(--cinza);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .grad-text {
+    background: linear-gradient(90deg, var(--verde2), var(--verde));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .page {
+    width: 960px;
+    margin: 0 auto;
+    background: var(--branco);
+    box-shadow: 0 4px 40px rgba(0,0,0,0.12);
+  }
+
+  /* COVER */
+  .cover {
+    background: var(--ink);
+    padding: 80px 80px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    right: -80px; top: -80px;
+    width: 420px; height: 420px;
+    border-radius: 50%;
+    border: 70px solid rgba(127,216,88,0.07);
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    right: 40px; bottom: -100px;
+    width: 260px; height: 260px;
+    border-radius: 50%;
+    border: 40px solid rgba(46,158,91,0.12);
+  }
+  .cover-logo {
+    font-family: 'Sora', sans-serif;
+    font-size: 11px;
+    font-weight: 300;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 8px;
+  }
+  .cover-rule {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--verde2), var(--verde));
+    margin-bottom: 48px;
+  }
+  .cover-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--verde2);
+    margin-bottom: 16px;
+  }
+  .cover h1 {
+    font-family: 'Sora', sans-serif;
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--branco);
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+  .cover-subtitle {
+    font-family: 'Sora', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 40px;
+  }
+  .cover-rule2 {
+    width: 100%;
+    height: 1px;
+    background: rgba(127,216,88,0.25);
+    margin-bottom: 32px;
+  }
+  .cover-tags { display: flex; gap: 12px; flex-wrap: wrap; }
+  .cover-tag {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase;
+    color: rgba(255,255,255,0.6); border: 1px solid rgba(255,255,255,0.2);
+    padding: 6px 14px; border-radius: 20px;
+  }
+  .cover-date { margin-top: 48px; font-size: 11px; color: rgba(255,255,255,0.4); letter-spacing: 0.05em; }
+
+  /* TOC */
+  .toc { background: #12241A; padding: 40px 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .toc-item { display: flex; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  .toc-num { font-family: 'Sora', sans-serif; font-size: 26px; font-weight: 800; color: var(--verde2); opacity: 0.7; min-width: 36px; }
+  .toc-text { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.75); }
+
+  .content { padding: 0 80px 80px; }
+
+  .section-header {
+    background: var(--ink); margin: 0 -80px; padding: 20px 80px;
+    display: flex; align-items: center; gap: 20px; margin-bottom: 40px; margin-top: 60px;
+  }
+  .section-num { font-size: 10px; font-weight: 700; letter-spacing: 0.2em; color: var(--verde2); text-transform: uppercase; }
+  .section-rule { width: 1px; height: 24px; background: rgba(127,216,88,0.5); }
+  .section-title { font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; color: var(--branco); }
+
+  .sub-title { font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 6px; margin-top: 36px; }
+  .sub-rule { width: 36px; height: 3px; background: linear-gradient(90deg, var(--verde2), var(--verde)); margin-bottom: 16px; }
+
+  .verde-box { border-left: 4px solid var(--verde); background: #EAF7EE; padding: 16px 20px; border-radius: 0 4px 4px 0; margin: 20px 0; font-size: 13px; line-height: 1.7; color: var(--cinza); }
+  .verde-box strong { color: var(--ink); }
+  .tint-box { border-left: 4px solid var(--ink); background: var(--tint); padding: 16px 20px; border-radius: 0 4px 4px 0; margin: 20px 0; font-size: 13px; line-height: 1.7; color: var(--cinza); }
+  .red-box { border-left: 4px solid var(--vermelho); background: #FBEFEE; padding: 16px 20px; border-radius: 0 4px 4px 0; margin: 20px 0; font-size: 13px; line-height: 1.7; color: var(--cinza); }
+  .red-box strong { color: var(--vermelho); }
+
+  .headline-box { background: var(--ink); padding: 28px 32px; border-radius: 10px; margin: 20px 0; }
+  .headline-box .label { font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--verde2); margin-bottom: 10px; }
+  .headline-box .text { font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 600; color: var(--branco); line-height: 1.5; }
+
+  .sobre-box { border-left: 4px solid var(--ink); background: var(--tint); padding: 24px 28px; border-radius: 0 4px 4px 0; margin: 20px 0; font-size: 13px; line-height: 2; color: var(--cinza); white-space: pre-line; }
+  .sobre-box .highlight { color: var(--ink); font-weight: 700; }
+
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+  th { background: var(--ink); color: var(--branco); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 12px 16px; text-align: left; }
+  th:not(:first-child) { text-align: center; }
+  td { padding: 11px 16px; font-size: 12.5px; border-bottom: 1px solid var(--cinza-claro); vertical-align: middle; }
+  td:not(:first-child) { text-align: center; }
+  tr:nth-child(even) td { background: #F7F8F6; }
+  .td-green { color: var(--verde); font-weight: 700; }
+
+  .frentes-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin: 20px 0; }
+  .frente-card { padding: 20px 16px; color: var(--branco); text-align: center; }
+  .frente-card.ink { background: var(--ink); }
+  .frente-card.red { background: #A8392B; }
+  .frente-card.verde { background: #226B41; }
+  .frente-card.verde2 { background: #5A8A2E; }
+  .frente-num { font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.85; margin-bottom: 6px; }
+  .frente-nome { font-family: 'Sora', sans-serif; font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+  .frente-meta { font-size: 10px; opacity: 0.85; line-height: 1.5; }
+
+  .checklist { list-style: none; margin: 12px 0 20px; }
+  .checklist li { display: flex; align-items: flex-start; gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--cinza-claro); font-size: 12.5px; line-height: 1.5; }
+  .checklist .box { flex: 0 0 16px; height: 16px; border: 2px solid var(--verde); border-radius: 4px; margin-top: 2px; }
+
+  .bullet-list { list-style: none; margin: 12px 0; }
+  .bullet-list li { display: flex; gap: 10px; padding: 6px 0; font-size: 12.5px; line-height: 1.6; border-bottom: 1px solid var(--cinza-claro); }
+  .bullet-list li::before { content: '→'; color: var(--verde); font-weight: 700; flex-shrink: 0; }
+  .bullet-list li strong { color: var(--ink); }
+
+  .lm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 20px 0; }
+  .lm-card { border: 1px solid var(--cinza-claro); border-top: 3px solid var(--ink); border-radius: 8px; overflow: hidden; }
+  .lm-keyword { background: linear-gradient(90deg, var(--verde2), var(--verde)); padding: 10px 16px; font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 800; color: var(--ink); }
+  .lm-body { padding: 14px 16px; }
+  .lm-name { font-size: 12px; font-weight: 700; color: var(--ink); margin-bottom: 6px; line-height: 1.4; }
+  .lm-format { display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--branco); background: var(--ink); padding: 3px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .lm-para { font-size: 11.5px; color: var(--cinza); line-height: 1.5; }
+  .lm-origin { font-size: 10px; color: #226B41; font-weight: 700; margin-top: 6px; }
+
+  .month-header { background: #12241A; padding: 18px 24px; margin: 44px 0 20px; border-radius: 8px; border-left: 4px solid var(--verde); }
+  .month-title { font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 800; color: var(--verde2); margin-bottom: 4px; }
+  .month-tema { font-size: 11.5px; color: rgba(255,255,255,0.65); font-style: italic; }
+
+  .week-header { background: var(--ink); padding: 14px 22px; display: flex; align-items: center; justify-content: space-between; margin: 26px 0 14px; border-radius: 8px; }
+  .week-title { font-family: 'Sora', sans-serif; font-size: 13px; font-weight: 700; color: var(--verde2); }
+  .week-tema { font-size: 10.5px; color: rgba(255,255,255,0.6); font-style: italic; }
+
+  .post-card { display: grid; grid-template-columns: 130px 1fr; border: 1px solid var(--cinza-claro); border-radius: 8px; overflow: hidden; margin-bottom: 10px; }
+  .post-fase { padding: 14px 12px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .post-fase.crenca { background: var(--ink); }
+  .post-fase.dor { background: #A8392B; }
+  .post-fase.autor { background: #226B41; }
+  .post-fase.caso { background: #5A8A2E; }
+  .fase-label { font-size: 9.5px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(255,255,255,0.85); margin-bottom: 6px; }
+  .fase-icon { font-size: 20px; margin-bottom: 6px; }
+  .fase-data { font-size: 9.5px; color: rgba(255,255,255,0.65); line-height: 1.4; }
+  .post-body { padding: 13px 16px; background: #FAFBFA; }
+  .post-row { display: flex; gap: 6px; margin-bottom: 5px; align-items: flex-start; }
+  .post-label { font-size: 9.5px; font-weight: 700; color: var(--ink); text-transform: uppercase; letter-spacing: 0.06em; flex-shrink: 0; min-width: 64px; margin-top: 2px; }
+  .post-val { font-size: 11.5px; color: var(--cinza); line-height: 1.5; }
+  .post-val.hook { font-style: italic; color: #555; }
+  .lm-badge { display: inline-block; background: var(--verde2); color: var(--ink); font-size: 9.5px; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+
+  .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0; }
+  .step-card { border: 1px solid var(--cinza-claro); border-radius: 8px; overflow: hidden; }
+  .step-header { background: var(--ink); padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
+  .step-day { font-family: 'Sora', sans-serif; font-size: 22px; font-weight: 800; color: var(--verde2); line-height: 1; }
+  .step-label { font-size: 10px; font-weight: 600; color: rgba(255,255,255,0.75); text-transform: uppercase; letter-spacing: 0.08em; }
+  .step-body { padding: 12px 14px; font-size: 12px; color: var(--cinza); line-height: 1.6; }
+
+  .footer { background: var(--ink); padding: 24px 80px; display: flex; align-items: center; justify-content: space-between; }
+  .footer-brand { font-family: 'Sora', sans-serif; font-size: 14px; font-weight: 800; color: var(--branco); }
+  .footer-brand span { color: var(--verde2); }
+  .footer-sub { font-size: 10px; color: rgba(255,255,255,0.45); letter-spacing: 0.06em; }
+
+  @media print { body{background:#fff;} .page{box-shadow:none; width:100%;} .section-header{margin:0 -40px; padding:20px 40px;} .content{padding:0 40px 40px;} }
+  @media (max-width: 720px) {
+    .page { width: 100%; }
+    .cover, .toc, .content, .footer { padding-left: 24px; padding-right: 24px; }
+    .section-header { margin: 0 -24px; padding: 20px 24px; }
+    .toc { grid-template-columns: 1fr; }
+    .frentes-grid, .lm-grid, .steps-grid { grid-template-columns: 1fr 1fr; }
+    .post-card { grid-template-columns: 1fr; }
+    .post-fase { flex-direction: row; gap: 8px; padding: 10px 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="cover">
+    <div class="cover-logo">MÉTODO DEMANDA INFINITA®</div>
+    <div class="cover-rule"></div>
+    <div class="cover-eyebrow">Estratégia de LinkedIn</div>
+    <h1>Plano de Ação<br>90 Dias</h1>
+    <div class="cover-subtitle grad-text">Gustavo Mello</div>
+    <div class="cover-rule2"></div>
+    <div class="cover-tags">
+      <span class="cover-tag">01 · Posicionamento</span>
+      <span class="cover-tag">02 · Diagnóstico SSI</span>
+      <span class="cover-tag">03 · Lead Magnets</span>
+      <span class="cover-tag">04 · Calendário 90 Dias</span>
+    </div>
+    <div class="cover-date">Julho de 2026 &nbsp;·&nbsp; Elaborado por Igor Miguel — Demanda Infinita®</div>
+  </div>
+
+  <div class="toc">
+    <div class="toc-item"><span class="toc-num">01</span><span class="toc-text">Posicionamento &amp; Headline</span></div>
+    <div class="toc-item"><span class="toc-num">02</span><span class="toc-text">Diagnóstico SSI</span></div>
+    <div class="toc-item"><span class="toc-num">03</span><span class="toc-text">Os 6 Lead Magnets</span></div>
+    <div class="toc-item"><span class="toc-num">04</span><span class="toc-text">Calendário Editorial — 90 Dias</span></div>
+  </div>
+
+  <div class="content">
+
+    <!-- SEÇÃO 1 -->
+    <div class="section-header">
+      <span class="section-num">01</span><div class="section-rule"></div><span class="section-title">Posicionamento</span>
+    </div>
+
+    <div class="sub-title">1.1 · Headline Otimizada</div>
+    <div class="sub-rule"></div>
+    <p style="font-size:12.5px;line-height:1.7;margin-bottom:16px;">
+      Base: o que você já validou na prática — os posts voltados a comercial performam muito melhor que qualquer outro tema. A headline comunica o resultado (não perder timing/venda) e o mecanismo (sistema, não CRM genérico), sem travar num único setor.
+    </p>
+    <div class="headline-box">
+      <div class="label">Nova Headline — Copie e cole no perfil</div>
+      <div class="text">Ajudo empresas a automatizar o comercial com IA — do primeiro contato ao fechamento, sem perder o timing certo &nbsp;|&nbsp; Sistemas de CRM + IA personalizados</div>
+    </div>
+
+    <div class="sub-title" style="margin-top:40px;">1.2 · Seção "Sobre" — Texto Completo</div>
+    <div class="sub-rule"></div>
+    <p style="font-size:12px;color:var(--cinza);margin-bottom:12px;font-style:italic;">Copie e cole diretamente no campo "Sobre" do perfil LinkedIn:</p>
+    <div class="sobre-box">
+<span class="highlight">A maioria das empresas descobre que perdeu uma venda tarde demais — quando o lead já esfriou e ninguém lembrou de ligar na hora certa.</span>
+
+Eu construo sistemas de CRM com IA acoplada que resolvem exatamente isso: não é um CRM genérico, é uma estrutura que analisa o perfil de compra do seu cliente — o que ele compra, quando costuma comprar — e avisa (ou até aciona automaticamente por e-mail ou WhatsApp) o momento certo de entrar em contato.
+
+Comecei desenvolvendo sites. Com a queda de demanda do mercado, migrei o foco para construir sistemas que resolvem o maior gargalo comercial que vejo em indústrias e empresas B2B: processo comercial sem estrutura, sem automação, dependendo da memória de alguém.
+
+<span class="highlight">Como funciono:
+→ Diagnóstico comercial: entendo o cenário e o processo de vendas de hoje
+→ Sistema personalizado: CRM + IA desenhado pra sua operação, do perfil de compra ao follow-up
+→ Proposta com ROI calculado: você vê o resultado esperado antes de investir</span>
+
+Não é sobre trocar seu time de vendas por IA. É sobre garantir que o contato certo aconteça na hora certa — sem depender de alguém lembrar.
+
+Para quem: empresas com processo comercial ativo — principalmente indústrias, mas a dor de "lead esfriando" não escolhe segmento.
+
+<span class="highlight">Se seu comercial hoje depende de alguém lembrar de ligar → vamos conversar.</span>
+    </div>
+
+    <!-- SEÇÃO 2 -->
+    <div class="section-header">
+      <span class="section-num">02</span><div class="section-rule"></div><span class="section-title">Diagnóstico — Social Selling Index (SSI)</span>
+    </div>
+
+    <div class="red-box">
+      <strong>⚠ Sem print oficial do SSI ainda.</strong> O que está abaixo são observações qualitativas ditas por você mesmo durante a call, olhando a tela — não é uma leitura direta de screenshot como fizemos com os outros dois pontos do método. <strong>Primeira ação prática: mandar o print oficial</strong> pra termos uma baseline numérica real e podermos medir evolução de verdade.
+    </div>
+
+    <div class="sub-title">2.1 · O que já sabemos (relato verbal, sem print)</div>
+    <div class="sub-rule"></div>
+    <ul class="bullet-list">
+      <li><strong>Criar relacionamentos:</strong> alto/bom — não é prioridade de esforço</li>
+      <li><strong>Estabelecer marca profissional</strong> e <strong>Localizar pessoas certas:</strong> médios, com espaço de melhora — sem número exato ainda</li>
+      <li><strong>Interagir oferecendo insights:</strong> autoestimado entre 18-20/25 — você começou a comentar ativamente em posts do público-alvo há só 1 semana, e isso já gerou 1 reunião marcada a partir de um comentário</li>
+      <li><strong>Setor do perfil:</strong> "Desenvolvimento de software" — ao contrário de outros casos, este está correto, não precisa corrigir</li>
+      <li><strong>Não usa Sales Navigator</strong> ainda</li>
+    </ul>
+
+    <div class="verde-box">
+      💡 <strong>O hábito mais recente já está funcionando.</strong> Uma semana comentando no público certo já rendeu 1 reunião. Isso confirma que o gargalo não é falta de audiência — é constância. É exatamente o que os 90 dias vão sistematizar.
+    </div>
+
+    <div class="sub-title" style="margin-top:40px;">2.2 · As 4 Frentes de Ação</div>
+    <div class="sub-rule"></div>
+
+    <div class="frentes-grid">
+      <div class="frente-card ink"><div class="frente-num">Frente 1</div><div class="frente-nome">Marca Profissional</div><div class="frente-meta">Headline + Sobre novos<br>Semanas 1–2</div></div>
+      <div class="frente-card red"><div class="frente-num">Frente 2</div><div class="frente-nome">Localizar Pessoas</div><div class="frente-meta">Ativar Sales Navigator<br>Mês 1</div></div>
+      <div class="frente-card verde"><div class="frente-num">Frente 3</div><div class="frente-nome">Interagir c/ Insights</div><div class="frente-meta">Manter e ampliar cadência<br>Contínuo</div></div>
+      <div class="frente-card verde2"><div class="frente-num">Frente 4</div><div class="frente-nome">Criar Relacionamentos</div><div class="frente-meta">Já forte, só manter<br>Contínuo</div></div>
+    </div>
+
+    <p style="font-size:12.5px;font-weight:700;color:var(--ink);margin:24px 0 8px;">Frente 1 — Checklist de Perfil</p>
+    <ul class="checklist">
+      <li><div class="box"></div><span>Mandar o print oficial do SSI pra termos baseline numérica</span></li>
+      <li><div class="box"></div><span>Aplicar a nova headline (seção 1.1)</span></li>
+      <li><div class="box"></div><span>Aplicar o novo texto de "Sobre" (seção 1.2)</span></li>
+      <li><div class="box"></div><span>Adicionar os cases reais (corretora de seguros, e-commerce) no "Destaque" do perfil</span></li>
+      <li><div class="box"></div><span>Rebalancear a rede: hoje mais focada em agências, meta é reequilibrar pra empresário/dor comercial</span></li>
+    </ul>
+
+    <p style="font-size:12.5px;font-weight:700;color:#A8392B;margin:24px 0 8px;">Frente 2 — Localizar Pessoas Certas</p>
+    <ul class="bullet-list">
+      <li><strong>Ativar Sales Navigator</strong> — hoje não é usado; critérios: Diretor, Gerente/Gestor, Dono, empresas com processo comercial ativo</li>
+      <li><strong>Visitar 15-20 perfis/dia do ICP</strong> — conta no SSI automaticamente</li>
+    </ul>
+
+    <p style="font-size:12.5px;font-weight:700;color:#226B41;margin:24px 0 8px;">Frente 3 — Manter a Rotina de Interação (já começou a funcionar)</p>
+    <ul class="bullet-list">
+      <li><strong>Comentar 10-30 posts/dia</strong> de Diretores, Gerentes, Donos/CEOs — já é seu hábito, só manter</li>
+      <li><strong>Publicar 3-4x/semana</strong> — conforme o calendário da Seção 4</li>
+    </ul>
+
+    <div class="sub-title" style="margin-top:40px;">2.3 · Meta de 90 Dias</div>
+    <div class="sub-rule"></div>
+    <table>
+      <thead><tr><th>Prazo</th><th>Meta</th><th>O que gera o resultado</th></tr></thead>
+      <tbody>
+        <tr><td>Semana 1–2</td><td class="td-green">Baseline definida</td><td>Print oficial do SSI + perfil corrigido (headline, sobre, destaque)</td></tr>
+        <tr><td>Mês 1</td><td class="td-green">Cadência consolidada</td><td>3-4 posts/semana + Sales Navigator ativo</td></tr>
+        <tr><td>Mês 2</td><td class="td-green">Pipeline visível</td><td>Métrica de leads → reuniões existindo pela primeira vez (hoje não há)</td></tr>
+        <tr><td>Mês 3</td><td class="td-green">≥1 reunião/semana</td><td>Consistência total + casos reais circulando</td></tr>
+      </tbody>
+    </table>
+
+    <!-- SEÇÃO 3 -->
+    <div class="section-header">
+      <span class="section-num">03</span><div class="section-rule"></div><span class="section-title">Os 6 Lead Magnets</span>
+    </div>
+
+    <p style="font-size:12.5px;line-height:1.7;margin-bottom:20px;font-style:italic;color:var(--cinza);">
+      Cada material é um "pedacinho" real do que você já constrói na prática — nunca o sistema inteiro, só o suficiente pra gerar valor e puxar conversa. Ativado por palavra-chave nos posts: o leitor comenta → você envia na DM → lead qualificado capturado.
+    </p>
+
+    <div class="lm-grid">
+      <div class="lm-card"><div class="lm-keyword">DIAGNÓSTICO</div><div class="lm-body">
+        <div class="lm-name">Checklist de diagnóstico comercial — os pontos que eu sempre avalio antes de propor qualquer sistema</div>
+        <span class="lm-format">PDF · 2 páginas</span>
+        <div class="lm-para">Empresário que quer saber onde o processo comercial está perdendo venda</div>
+        <div class="lm-origin">Seu processo real de vendas</div>
+      </div></div>
+      <div class="lm-card"><div class="lm-keyword">PROSPECÇÃO</div><div class="lm-body">
+        <div class="lm-name">Estrutura do agente de prospecção ativa (o mesmo esqueleto do case real)</div>
+        <span class="lm-format">PDF · 2 páginas</span>
+        <div class="lm-para">Quer automatizar a prospecção sem depender só de indicação</div>
+        <div class="lm-origin">Case corretora de seguros</div>
+      </div></div>
+      <div class="lm-card"><div class="lm-keyword">FOLLOWUP</div><div class="lm-body">
+        <div class="lm-name">Framework de follow-up automatizado com IA</div>
+        <span class="lm-format">PDF · 2 páginas</span>
+        <div class="lm-para">Lead esfria porque ninguém lembrou de retomar contato</div>
+        <div class="lm-origin">Dor comercial central</div>
+      </div></div>
+      <div class="lm-card"><div class="lm-keyword">ROI</div><div class="lm-body">
+        <div class="lm-name">Calculadora de ROI comercial — a mesma que você usa nas propostas</div>
+        <span class="lm-format">Planilha</span>
+        <div class="lm-para">Empresário que quer saber quanto vale automatizar antes de investir</div>
+        <div class="lm-origin">Seu processo real de proposta</div>
+      </div></div>
+      <div class="lm-card"><div class="lm-keyword">ATENDIMENTO</div><div class="lm-body">
+        <div class="lm-name">Estrutura de IA de atendimento/suporte via WhatsApp</div>
+        <span class="lm-format">PDF · 2 páginas</span>
+        <div class="lm-para">Quer tirar volume repetitivo de "onde está meu pedido" do time</div>
+        <div class="lm-origin">Case e-commerce</div>
+      </div></div>
+      <div class="lm-card"><div class="lm-keyword">CRM</div><div class="lm-body">
+        <div class="lm-name">Guia de CRM + IA personalizado por perfil de compra</div>
+        <span class="lm-format">PDF · 2 páginas</span>
+        <div class="lm-para">Cansou de CRM genérico que só guarda contato, não gera insight</div>
+        <div class="lm-origin">Seu produto principal</div>
+      </div></div>
+    </div>
+
+    <!-- SEÇÃO 4 -->
+    <div class="section-header">
+      <span class="section-num">04</span><div class="section-rule"></div><span class="section-title">Calendário Editorial — 90 Dias</span>
+    </div>
+
+    <p style="font-size:12px;margin-bottom:8px;color:var(--cinza);">
+      <strong style="color:var(--ink);">Frequência:</strong> Segunda · Quarta · Sexta (3-4 posts/semana) &nbsp;|&nbsp;
+      <span style="background:var(--ink);color:white;padding:2px 8px;border-radius:10px;font-size:10px;">⚡ CRENÇA</span>&nbsp;
+      <span style="background:#A8392B;color:white;padding:2px 8px;border-radius:10px;font-size:10px;">🔻 DOR</span>&nbsp;
+      <span style="background:#226B41;color:white;padding:2px 8px;border-radius:10px;font-size:10px;">🎯 AUTORIDADE</span>&nbsp;
+      <span style="background:#5A8A2E;color:white;padding:2px 8px;border-radius:10px;font-size:10px;">✅ CASO</span>
+    </p>
+    <p style="font-size:12px;margin-bottom:16px;color:var(--cinza);font-style:italic;">
+      Mês 1 estabelece a tese central (comercial é a dor, não precisa nichar) e a autoridade. Mês 2 mostra o mecanismo (como o sistema funciona). Mês 3 traz prova e caminha pra oferta direta.
+    </p>
+
+    <!-- MÊS 1 -->
+    <div class="month-header"><div class="month-title">Mês 1 — Fundamentos &amp; Autoridade</div><div class="month-tema">A tese central (dor comercial, não nicho) e a trajetória real</div></div>
+
+    <div class="week-header"><div class="week-title">Semana 1</div><div class="week-tema">Comercial é a dor. Sistema, não ferramenta solta.</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Comercial não precisa de mais ferramenta solta. Precisa de sistema.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Toda vez que eu falo de comercial, o post performa melhor que qualquer outro tema. Isso não é coincidência."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">DIAGNÓSTICO</span>Checklist de diagnóstico comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Comecei fazendo site. Hoje construo sistemas que fecham venda.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"A demanda de site caiu. Eu não. Migrei pra resolver um problema maior: comercial sem estrutura."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val">— post de autoridade, sem isca</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O lead esfria enquanto seu time decide quem liga primeiro</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Enquanto ninguém decide quem vai ligar, o lead já esqueceu que preencheu o formulário."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">FOLLOWUP</span>Framework de follow-up automatizado</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 2</div><div class="week-tema">Não nichar, resolver a dor</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Você não precisa nichar seu produto pra vender mais. Precisa resolver uma dor clara.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Já tentei nichar post em indústria, em imobiliária. Sabe o que vem? Empresário de todo canto."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">DIAGNÓSTICO</span>Checklist de diagnóstico comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Um agente que gerou mais de 100 mil impressões quando eu mostrei como funciona</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Mostrei o esqueleto de um agente de prospecção que construí. Mais de 100 mil pessoas viram."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">PROSPECÇÃO</span>Estrutura do agente de prospecção</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">CRM genérico não sabe quando seu cliente vai comprar de novo</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Seu CRM guarda o contato. Mas ele sabe quando esse cliente costuma comprar de novo?"</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">CRM</span>Guia de CRM + IA personalizado</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 3</div><div class="week-tema">A dor não escolhe segmento</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">A dor comercial não escolhe segmento</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Indústria, e-commerce, serviço — o processo comercial quebra do mesmo jeito em todo lugar."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">DIAGNÓSTICO</span>Checklist de diagnóstico comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Como uma IA resolve "onde está meu pedido" sem seu time tocar em nada</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Cliente manda 'onde está meu pedido' no WhatsApp. A IA já responde. Ninguém do time precisou entrar no sistema."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ATENDIMENTO</span>Estrutura de IA de atendimento</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Diretor aprova, dono trava. O ciclo de venda mais chato que existe</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"A reunião foi ótima. O diretor amou. Só que agora ele precisa vender a ideia pro dono. E aí a venda para."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ROI</span>Calculadora de ROI comercial</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 4</div><div class="week-tema">Timing certo, não substituição</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Automação comercial não é sobre substituir vendedor</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Ninguém precisa de menos vendedor. Precisa que o vendedor chegue na hora certa."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">FOLLOWUP</span>Framework de follow-up automatizado</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">De site a sistema comercial: por que eu mudei de posicionamento</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Troquei 'faço site' por 'construo sistema que fecha venda'. Foi a decisão mais óbvia que eu deixei de tomar por anos."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val">— post de autoridade, sem isca</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase caso"><div class="fase-label">CASO</div><div class="fase-icon">✅</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O comentário que virou reunião marcada direto na agenda do fundador</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"[anonimizado] O fundador de uma fintech conhecida marcou reunião direto na minha agenda. Veio do funil, não de indicação."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">DIAGNÓSTICO</span>Checklist de diagnóstico comercial</span></div>
+    </div></div>
+
+    <!-- MÊS 2 -->
+    <div class="month-header"><div class="month-title">Mês 2 — Mecanismo &amp; Processo</div><div class="month-tema">Como o sistema funciona de verdade — prospecção, follow-up, ROI, atendimento</div></div>
+
+    <div class="week-header"><div class="week-title">Semana 5</div><div class="week-tema">Processo sem métrica não existe</div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Você sabe quantos leads viraram reunião esse mês?</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Perguntei pra um empresário quantos leads viraram reunião esse mês. Ele não sabia. A maioria não sabe."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ROI</span>Calculadora de ROI comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Como funciona um CRM que conhece o perfil de compra do seu cliente</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"O sistema sabe que aquele cliente compra a cada 45 dias. Se passar de 50, ele já avisa o vendedor."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">CRM</span>Guia de CRM + IA personalizado</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Prospecção ativa não precisa de time grande</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Um agente. Um esqueleto de automação. Foi o que gerou mais de 100 mil impressões quando eu mostrei."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">PROSPECÇÃO</span>Estrutura do agente de prospecção</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 6</div><div class="week-tema">Follow-up que não depende de memória</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Follow-up manual não escala. E seu concorrente já sabe disso.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Anotar em planilha quem precisa de follow-up funciona até o dia 20 do mês. Depois, alguém esquece."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">FOLLOWUP</span>Framework de follow-up automatizado</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O framework de follow-up que eu uso pros meus próprios clientes</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Não é sobre mandar mais mensagem. É sobre mandar a mensagem certa, na hora certa, sem alguém ter que lembrar."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">FOLLOWUP</span>Framework de follow-up automatizado</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Toda proposta comercial devia responder uma pergunta: quanto isso vale em R$?</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Você apresenta a solução. O empresário pensa 'legal, mas quanto isso vale pra mim'? Poucas propostas respondem isso."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ROI</span>Calculadora de ROI comercial</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 7</div><div class="week-tema">Prova de ROI e atendimento</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Você não precisa acreditar que vai funcionar. Precisa calcular.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"'Será que vale a pena' não é pergunta de opinião. É conta. Leads x conversão x ticket médio."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ROI</span>Calculadora de ROI comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Como eu monto uma proposta comercial em minutos, com ROI embutido</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Reunião de diagnóstico terminou. Em minutos, a proposta com calculadora de ROI já está pronta."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val">— post de autoridade, sem isca</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">"Onde está meu pedido" é a pergunta que mais consome o time de suporte</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Metade do time de suporte de um e-commerce passa o dia respondendo a mesma pergunta."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ATENDIMENTO</span>Estrutura de IA de atendimento</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 8</div><div class="week-tema">Fechamento do mês 2</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">CRM não é planilha bonita. É inteligência sobre quando seu cliente compra.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"A maioria dos CRMs guarda dado. Poucos avisam o vendedor no momento certo de agir."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">CRM</span>Guia de CRM + IA personalizado</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O diagnóstico comercial que eu faço antes de propor qualquer sistema</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Nunca proponho sistema sem antes entender onde exatamente o processo comercial está travando."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">DIAGNÓSTICO</span>Checklist de diagnóstico comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">A maioria das empresas descobre o problema comercial tarde demais</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Só quando a venda caiu 30% é que alguém pergunta: será que o processo comercial tem furo?"</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">DIAGNÓSTICO</span>Checklist de diagnóstico comercial</span></div>
+    </div></div>
+
+    <!-- MÊS 3 -->
+    <div class="month-header"><div class="month-title">Mês 3 — Prova &amp; Conversão</div><div class="month-tema">Casos reais, consolidação de autoridade e caminho pra oferta direta</div></div>
+
+    <div class="week-header"><div class="week-title">Semana 9</div><div class="week-tema">Automação não é luxo de grande empresa</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Automação comercial não é luxo de empresa grande</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Achar que automação comercial é 'coisa de empresa grande' é o motivo pelo qual tanta empresa média perde venda todo mês."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">PROSPECÇÃO</span>Estrutura do agente de prospecção</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O que aprendi criando sistemas comerciais pra empresas de todo tipo</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Indústria, e-commerce, serviço — o mecanismo por trás do processo comercial se repete mais do que a maioria imagina."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val">— post de autoridade, sem isca</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Enquanto seu time decide quem liga primeiro, seu concorrente já ligou</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Velocidade de resposta fecha mais venda do que preço, em muitos casos. E quase ninguém mede isso."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">FOLLOWUP</span>Framework de follow-up automatizado</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 10</div><div class="week-tema">Prova em profundidade</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O CRM que sua empresa usa sabe quando seu cliente vai comprar de novo?</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Pergunta simples: seu CRM avisa quando um cliente recorrente está 'atrasado' pra comprar de novo?"</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">CRM</span>Guia de CRM + IA personalizado</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase caso"><div class="fase-label">CASO</div><div class="fase-icon">✅</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">A IA de atendimento que resolve "onde está meu pedido" há meses, sem parar</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"[anonimizado] Uma IA de atendimento roda há meses num e-commerce, resolvendo consulta de pedido via WhatsApp. Sem parar, sem reclamação."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ATENDIMENTO</span>Estrutura de IA de atendimento</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">80% das cotações não fecham. Você sabe por quê?</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Se você não mede quantas cotações viram venda, não tem como saber onde o processo está furando."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ROI</span>Calculadora de ROI comercial</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 11</div><div class="week-tema">Bastidor técnico + prova</div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Uso IA pra construir minhas próprias landing pages em menos de uma hora</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Peço a copy, peço o design, publico. Uma landing page nova em menos de uma hora — e uso isso pros meus próprios clientes também."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val">— post de autoridade, sem isca</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Cenário pessimista, realista, otimista — toda decisão de investimento merece os três</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Antes de qualquer proposta, eu mostro 3 cenários de resultado. Ninguém decide só no otimista."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ROI</span>Calculadora de ROI comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase caso"><div class="fase-label">CASO</div><div class="fase-icon">✅</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O esqueleto de um agente que passou de 100 mil impressões</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"[anonimizado] Peguei um agente de prospecção real, tirei os dados do cliente, deixei só a estrutura. Mais de 100 mil pessoas viram."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">PROSPECÇÃO</span>Estrutura do agente de prospecção</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 12</div><div class="week-tema">Consolidação</div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Sistema comercial bom não substitui vendedor. Ele faz o vendedor chegar na hora certa.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"O medo de 'IA vai substituir meu time' trava mais empresa do que ajuda. Não é sobre isso."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">CRM</span>Guia de CRM + IA personalizado</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Por que eu saí de desenvolvimento de site pra construir sistema comercial com IA</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Não foi uma crise que me fez mudar. Foi perceber onde o problema real das empresas estava."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val">— post de autoridade, sem isca</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase dor"><div class="fase-label">DOR</div><div class="fase-icon">🔻</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Follow-up bom não é insistência. É timing.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Mandar mensagem toda semana não é follow-up. É spam. O timing certo é outra coisa."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">FOLLOWUP</span>Framework de follow-up automatizado</span></div>
+    </div></div>
+
+    <div class="week-header"><div class="week-title">Semana 13</div><div class="week-tema">Oferta direta — fechamento dos 90 dias</div></div>
+    <div class="post-card"><div class="post-fase autor"><div class="fase-label">AUTORIDADE</div><div class="fase-icon">🎯</div><div class="fase-data">Segunda</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">O que acontece na reunião de diagnóstico comercial que eu faço</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Diagnóstico, protótipo em HTML, proposta com ROI calculado — aqui está exatamente o processo."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">DIAGNÓSTICO</span>Checklist de diagnóstico comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase crenca"><div class="fase-label">CRENÇA</div><div class="fase-icon">⚡</div><div class="fase-data">Quarta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Sua empresa não precisa de mais lead. Precisa não perder o lead que já tem.</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Antes de gastar mais em geração de lead, vale ver quantos dos que você já tem simplesmente esfriaram."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val"><span class="lm-badge">ROI</span>Calculadora de ROI comercial</span></div>
+    </div></div>
+    <div class="post-card"><div class="post-fase caso"><div class="fase-label">OFERTA</div><div class="fase-icon">🚀</div><div class="fase-data">Sexta</div></div><div class="post-body">
+      <div class="post-row"><span class="post-label">Tema</span><span class="post-val">Vou ser direto: se seu comercial depende de alguém lembrar de ligar, vale a conversa</span></div>
+      <div class="post-row"><span class="post-label">Hook</span><span class="post-val hook">"Vou ser direto: se hoje seu processo comercial depende de alguém lembrar de ligar na hora certa, vale a conversa."</span></div>
+      <div class="post-row"><span class="post-label">Lead Magnet</span><span class="post-val">— CTA direto pra reunião de diagnóstico</span></div>
+    </div></div>
+
+    <!-- PRÓXIMOS PASSOS -->
+    <div class="section-header" style="margin-top:60px;">
+      <span class="section-num">⚡</span><div class="section-rule"></div><span class="section-title">Próximos Passos Imediatos — Esta Semana</span>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-header"><div class="step-day">D1</div><div class="step-label">SSI Oficial</div></div><div class="step-body">Mandar o print oficial do SSI pra termos baseline numérica real.</div></div>
+      <div class="step-card"><div class="step-header"><div class="step-day">D2</div><div class="step-label">Perfil Visual</div></div><div class="step-body">Aplicar a nova headline e seção "Sobre". Adicionar cases no "Destaque".</div></div>
+      <div class="step-card"><div class="step-header"><div class="step-day">D3</div><div class="step-label">Primeiro Post</div></div><div class="step-body">Publicar o Post 1 do calendário (Semana 1, Segunda).</div></div>
+      <div class="step-card"><div class="step-header"><div class="step-day">D3+</div><div class="step-label">Rotina Diária</div></div><div class="step-body">Manter os 10-30 comentários/dia que você já começou — é o que mais está funcionando agora.</div></div>
+      <div class="step-card"><div class="step-header"><div class="step-day">S1</div><div class="step-label">Sales Navigator</div></div><div class="step-body">Ativar e configurar com o ICP: Diretor, Gerente/Gestor, Dono.</div></div>
+      <div class="step-card"><div class="step-header"><div class="step-day">S2</div><div class="step-label">Materiais Pendentes</div></div><div class="step-body">Enviar material institucional, proposta comercial e biblioteca de referências.</div></div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <div>
+      <div class="footer-brand">Gustavo <span>Mello</span></div>
+      <div class="footer-sub">Método Demanda Infinita®</div>
+    </div>
+    <div style="text-align:right;">
+      <div class="footer-sub">Elaborado por Igor Miguel — Demanda Infinita®</div>
+      <div class="footer-sub">Julho de 2026</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
